@@ -1,0 +1,86 @@
+/* KdKs-hudinfo: sized in vh so it scales with any resolution. --s = Config.Scale */
+:root { --s: 1; }
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    overflow: hidden;
+    user-select: none;
+    font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+}
+
+#hudinfo {
+    position: absolute;
+    left: 29vh;
+    bottom: 0.8vh;
+    display: flex;
+    flex-direction: column;
+    gap: calc(0.9vh * var(--s));
+    color: #fff;
+    text-shadow: 0 0 0.35vh rgba(0, 0, 0, 0.85), 0 0.1vh 0.2vh rgba(0, 0, 0, 0.9);
+    transition: opacity 0.2s ease;
+}
+
+.hidden { display: none !important; }
+#hudinfo.fade { opacity: 0; }
+
+.row { display: flex; align-items: center; }
+
+/* ---- weapon ---- */
+.weapon { gap: calc(0.9vh * var(--s)); padding-left: calc(0.4vh * var(--s)); }
+
+.gun {
+    width: calc(2.4vh * var(--s));
+    height: calc(1.2vh * var(--s));
+    fill: #fff;
+    filter: drop-shadow(0 0 0.3vh rgba(0, 0, 0, 0.8));
+    flex: none;
+}
+
+.text { display: flex; flex-direction: column; line-height: 1.15; }
+
+.label {
+    font-size: calc(1.45vh * var(--s));
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+}
+
+.ammo {
+    font-size: calc(1.15vh * var(--s));
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.55);
+}
+
+/* ---- zone ---- */
+.zone { gap: calc(0.7vh * var(--s)); }
+
+.circle {
+    width: calc(3vh * var(--s));
+    height: calc(3vh * var(--s));
+    border-radius: 50%;
+    border: calc(0.22vh * var(--s)) solid rgba(255, 255, 255, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    background: rgba(0, 0, 0, 0.15);
+    flex: none;
+}
+
+.circle svg {
+    width: calc(1.35vh * var(--s));
+    height: calc(1.35vh * var(--s));
+    fill: #fff;
+}
+
+.pill {
+    font-size: calc(1.5vh * var(--s));
+    font-weight: 600;
+    padding: calc(0.55vh * var(--s)) calc(1.6vh * var(--s));
+    border: calc(0.22vh * var(--s)) solid rgba(255, 255, 255, 0.85);
+    border-radius: calc(2vh * var(--s));
+    background: rgba(0, 0, 0, 0.15);
+    white-space: nowrap;
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="hudinfo" class="hidden">
+        <div id="weapon" class="row weapon hidden">
+            <svg class="gun" viewBox="0 0 64 32" aria-hidden="true">
+                <path d="M2 11h34l2-3h10l1 3h9l4 2v4h-6l-2 3h-9l-3 9h-8l2-9h-6l-2 3h-7l1-3H2z" />
+            </svg>
+            <div class="text">
+                <div id="weapon-label" class="label"></div>
+                <div id="weapon-ammo" class="ammo hidden"></div>
+            </div>
+        </div>
+        <div class="row zone">
+            <div class="circle">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M12 2.5 19 20l-7-3.6L5 20z" />
+                </svg>
+            </div>
+            <div id="zone-name" class="pill"></div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
