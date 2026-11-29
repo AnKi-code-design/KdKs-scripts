@@ -8,7 +8,7 @@ Standalone FiveM resources written for the KdKs server (ESX Legacy + ox_lib).
 | `KdKs-hudinfo` | Small HUD widget: current weapon, ammo (clip/reserve) and zone name. | ox_inventory |
 | `KdKs-policegarage` | Job-locked PD/EMS fleet garages with a ped, Alt (ox_target) menu, spawn spots and store zone. Admins place garages in-game with `/fleetgarage`. | es_extended, ox_lib, ox_target |
 | `KdKs-speedcap` | Caps every vehicle at a configurable top speed (default 280 km/h), skipping planes and helicopters. | — |
-| `KdKs-playerids` | Shows server IDs above nearby players while a key is held. | es_extended |
+| `KdKs-playerids` | Press F11 to show server IDs (and jobs) above nearby players for a few seconds. | es_extended |
 
 ## Install
 
